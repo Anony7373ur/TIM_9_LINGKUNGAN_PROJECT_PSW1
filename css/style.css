@@ -1,0 +1,95 @@
+*, *::before, *::after { box-sizing: border-box; }
+main { width: min(92%, 68rem); margin-inline: auto; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: linear-gradient(135deg, #18701d, #69ff76);
+  box-shadow: 0px 3px 9px black;
+}   
+
+.logo {
+  height: 80px;
+  border-radius: 100%;
+  box-shadow: 0 0 30px black;
+}
+
+.judul {
+  margin: 0;
+  padding-left: 10px;
+  font-size: 32px;
+  color: #ffffff;
+  
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+}
+
+nav a{
+  flex: auto;
+  margin: 0;
+  padding: 10px;
+  font-weight: 600;
+  text-align: center;
+   background-color: #03b000;
+  color: #ffffff;
+  transition: background-color, transform 0.2s ease;
+  border-radius: 6px;
+  border: 3px solid #000000;
+  border-radius: 4px;
+   box-shadow: 1px 3px 0px #000000;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  text-decoration: none;
+}
+
+.navi-2{
+    flex: auto;
+  margin: 0;
+  padding: 10px;
+  font-weight: 600;
+  text-align: center;
+  background: linear-gradient(260deg, rgb(118, 254, 101), rgb(15, 160, 7));
+  color: #ffffff;
+  transition: background-color, transform 0.2s ease;
+  border-radius: 6px;
+  border: 3px solid #000000;
+  border-radius: 4px;
+   box-shadow: 1px 3px 0px #000000;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+
+.navi-2:hover, nav a:hover {
+   background: #e3ffdc;
+  transform: translate(0, -3px);
+  box-shadow: 2px 5px 0px #000000;
+  color: black;
+  
+}
+
+.navi-2:active, nav a:active {
+     transform: translate(0px, 0px);
+    box-shadow: 0px 0px 0px #000000;
+}
+
+nav a[aria-current="page"] {
+  background: #e3ffdc;
+  color: black;
+}
+ 
+  
